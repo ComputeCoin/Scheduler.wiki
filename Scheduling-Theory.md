@@ -19,7 +19,7 @@ In order to describe the process, it will be useful to define some variables tha
   
 A scheduling system consists of two parts: queue and service mechanism.
   
-At Time t
+Until Time t
   
 A(t): Number of Consumers Arrived (between 0 and INF)
   
@@ -35,4 +35,8 @@ Z_in(t): Size of Resources Requested (between negative INF and 0)
   
 Z_out(t): Size of Resources Released (between 0 and INF)
   
-\delta Z = 
+\delta Z: Size of Resources being Used (between 0 and INF)
+  
+\delta Z = Z_out(t) - Z_in(t)
+  
+Open(R(t)) = R(t) - \delta Z: Size of Resources Open
