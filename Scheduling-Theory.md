@@ -30,6 +30,7 @@ C(t): Number of Consumers in the Scheduling System (between 0 and INF)
 C(t) = D(t) - A(t).
   
   
+  
 Z_in(t): Size of Resources Allocated (between negative INF and 0)
   
 Z_out(t): Size of Resources Released (between 0 and INF)
