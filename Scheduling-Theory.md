@@ -17,7 +17,7 @@ In order to describe the process, it will be useful to define some variables tha
 1. Sink:
   
   
-A scheduling system consists of two parts in order: queue and service mechanism.
+A scheduling system consists of two parts: queue and service mechanism.
   
 A(t): Number of Consumers Having Arrived at Time t (between 0 and INF)
   
