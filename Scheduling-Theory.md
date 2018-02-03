@@ -4,4 +4,4 @@ The main difference between a queueing system and a scheduling system is in the 
 
 In order to describe the process, it will be useful to define some variables that will perform some book keeping. I make the following
 
-<math alt="Square root of pi">\sqrt{\pi}</math>
+<math>$\sqrt{3}</math>
