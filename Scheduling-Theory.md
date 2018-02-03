@@ -6,12 +6,21 @@ In order to describe the process, it will be useful to define some variables tha
 
 1. Source: 
 
-   A collection of consumers providing inputs to the scheduling system.
+    A collection of consumers providing inputs to the scheduling system. 
 
-   Characteristics:
+    Characteristics:
 
       + Interarrival Distribution
       + Size
 1. Queue:
 1. Service Mechanism:
 1. Sink:
+  
+A scheduling system consists of two parts in order: queue and service mechanism.
+  
+A(t): Number of Consumers Having Arrived at Time t (between 0 and INF)
+D(t): Number of Consumers Having Departed at Time t (between 0 and INF)
+C(t): Number of Consumers Currently in the Scheduling System
+  
+C(t) = D(t) - A(t).
+  
