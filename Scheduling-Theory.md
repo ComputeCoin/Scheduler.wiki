@@ -39,4 +39,6 @@ Z_out(t): Size of Resources Released (between 0 and INF)
   
 \delta Z = Z_out(t) - Z_in(t)
   
+R(t): Size of Resources in Total (between 0 and INF)
+  
 Open(R(t)) = R(t) - \delta Z: Size of Resources Open
