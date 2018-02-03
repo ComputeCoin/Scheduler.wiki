@@ -4,4 +4,4 @@ The main difference between a queueing system and a scheduling system is in the 
 
 In order to describe the process, it will be useful to define some variables that will perform some book keeping. I make the following
 
-\[$\sqrt{3}\]
+<a href="https://www.codecogs.com/eqnedit.php?latex=$\sqrt{3}" target="_blank"><img src="https://latex.codecogs.com/gif.latex?$\sqrt{3}" title="$\sqrt{3}" /></a>
