@@ -27,7 +27,6 @@ D(t): Number of Consumers Departed (between 0 and INF)
   
 C(t): Number of Consumers in the Scheduling System (between 0 and INF)
   
-  
 C(t) = D(t) - A(t).
   
   
@@ -42,3 +41,4 @@ Z_out(t): Size of Resources Released (between 0 and INF)
 R(t): Size of Resources in Total (between 0 and INF)
   
 Open(R(t)) = R(t) - \delta Z: Size of Resources Open
+  
