@@ -19,7 +19,9 @@ In order to describe the process, it will be useful to define some variables tha
 A scheduling system consists of two parts in order: queue and service mechanism.
   
 A(t): Number of Consumers Having Arrived at Time t (between 0 and INF)
+  
 D(t): Number of Consumers Having Departed at Time t (between 0 and INF)
+  
 C(t): Number of Consumers Currently in the Scheduling System
   
 C(t) = D(t) - A(t).
