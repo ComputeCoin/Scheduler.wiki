@@ -11,7 +11,7 @@ In order to describe the process, it will be useful to define some variables tha
     Characteristics:
 
       + Interarrival Distribution
-      + Size
+      + Maximum Size
 1. Queue:
 1. Service Mechanism:
 1. Sink:
