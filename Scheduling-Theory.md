@@ -58,3 +58,5 @@ Open(R(t)) = R(t) - \delta Z: Size of Resources Open
 <img src="https://latex.codecogs.com/svg.latex?\Large&space;x=\frac{-b\pm\sqrt{b^2-4ac}}{2a}" title="\Large x=\frac{-b\pm\sqrt{b^2-4ac}}{2a}" />
   
 <a href="https://www.codecogs.com/eqnedit.php?latex=$A(t)$" target="_blank"><img src="https://latex.codecogs.com/gif.latex?$A(t)$" title="$A(t)$" /></a>
+  
+![](https://latex.codecogs.com/svg.latex?$A(t)$)
