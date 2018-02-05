@@ -42,7 +42,7 @@ C(t): Number of Consumers in the Scheduling System (between 0 and INF)
   
 C(t) = D(t) - A(t).
   
-  
+G(t): Number of Consumers being Served (between 0 and INF)
   
 Z_in(t): Size of Resources Allocated (between negative INF and 0)
   
@@ -55,6 +55,6 @@ Z_out(t): Size of Resources Released (between 0 and INF)
 R(t): Size of Resources in Total (between 0 and INF)
   
 Open(R(t)) = R(t) - \delta Z: Size of Resources Open
-
+  
 <img src="https://latex.codecogs.com/svg.latex?\Large&space;x=\frac{-b\pm\sqrt{b^2-4ac}}{2a}" title="\Large x=\frac{-b\pm\sqrt{b^2-4ac}}{2a}" />
   
