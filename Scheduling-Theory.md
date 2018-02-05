@@ -59,4 +59,6 @@ Open(R(t)) = R(t) - \delta Z: Size of Resources Open
   
 <a href="https://www.codecogs.com/eqnedit.php?latex=$A(t)$" target="_blank"><img src="https://latex.codecogs.com/gif.latex?$A(t)$" title="$A(t)$" /></a>
   
+<div style="float:left">
 ![](https://latex.codecogs.com/svg.latex?$A(t)$)afwfwefwa
+</div>
