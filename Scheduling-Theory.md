@@ -8,7 +8,7 @@ In order to describe the process, it will be useful to define some variables tha
     * Definition:
       + A specification, s, is a pair (X, L) where X is a set, and L is a set of requirements over X. 
       + A specification over a set X, Spec(X), can be denoted as the following.
-      + $$\bigcap{Req_{c}(X)}$$
+      + <img src="https://latex.codecogs.com/svg.latex?$\bigcap{Req_{c}(X)}$"/>
         
 * #### Resource:
 * #### Consumer:
@@ -22,9 +22,8 @@ In order to describe the process, it will be useful to define some variables tha
       + Interarrival Distribution (M=exponential, L=erlang)
       + Maximum Size
     * Variables:
-      + <a href="https://www.codecogs.com/eqnedit.php?latex=$A(t)$" target="_blank">
-          <img src="https://latex.codecogs.com/gif.latex?$A(t)$" title="$A(t)$" />
-        </a>
+      + <img src="https://latex.codecogs.com/svg.latex?$A(t)$"/>
+  
 * #### Queue: 
 * #### Service Mechanism: 
 * #### Sink: 
@@ -34,13 +33,13 @@ A scheduling system consists of two parts: queue and service mechanism. It can h
   
 Until Time t
   
-<a href="https://www.codecogs.com/eqnedit.php?latex=$A(t)$" target="_blank"><img src="https://latex.codecogs.com/gif.latex?$A(t)$" title="$A(t)$" /></a>: Number of Consumers Arrived (between 0 and INF)
+<img src="https://latex.codecogs.com/svg.latex?$A(t)$"/>: Number of Consumers Arrived (<img src="https://latex.codecogs.com/svg.latex?$\in \mathbb{N}_{\geqslant}_{0}$"/>)
   
-D(t): Number of Consumers Departed (between 0 and INF)
+<img src="https://latex.codecogs.com/svg.latex?$D(t)$"/>: Number of Consumers Departed (between 0 and INF)
   
-C(t): Number of Consumers in the Scheduling System (between 0 and INF)
+<img src="https://latex.codecogs.com/svg.latex?$C(t)$"/>: Number of Consumers in the Scheduling System (between 0 and INF)
   
-C(t) = D(t) - A(t).
+<img src="https://latex.codecogs.com/svg.latex?$C(t)=A(t)-D(t)$"/>
   
 G(t): Number of Consumers being Served (between 0 and INF)
   
@@ -58,3 +57,4 @@ Open(R(t)) = R(t) - \delta Z: Size of Resources Open
   
 <img src="https://latex.codecogs.com/svg.latex?\Large&space;x=\frac{-b\pm\sqrt{b^2-4ac}}{2a}" title="\Large x=\frac{-b\pm\sqrt{b^2-4ac}}{2a}" />
   
+<a href="https://www.codecogs.com/eqnedit.php?latex=$A(t)$" target="_blank"><img src="https://latex.codecogs.com/gif.latex?$A(t)$" title="$A(t)$" /></a>
