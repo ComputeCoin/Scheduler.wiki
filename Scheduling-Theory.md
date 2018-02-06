@@ -40,24 +40,24 @@ Until Time t
   
 <img align="center" src="https://latex.codecogs.com/svg.latex?$A(t)$"/>: Number of Consumers Arrived (<img align="center" src="https://latex.codecogs.com/svg.latex?$\in\mathbb{Z}_{\geqslant}_{0}$"/>)
   
-<img align="center" src="https://latex.codecogs.com/svg.latex?$D(t)$"/>: Number of Consumers Departed (<img align="center" src="https://latex.codecogs.com/svg.latex?$\in\mathbb{N}_{\geqslant}_{0}$"/>)
+<img align="center" src="https://latex.codecogs.com/svg.latex?$D(t)$"/>: Number of Consumers Departed (<img align="center" src="https://latex.codecogs.com/svg.latex?$\in\mathbb{Z}_{\geqslant}_{0}$"/>)
   
-<img align="center" src="https://latex.codecogs.com/svg.latex?$C(t)$"/>: Number of Consumers in the Scheduling System (<img align="center" src="https://latex.codecogs.com/svg.latex?$\in\mathbb{N}_{\geqslant}_{0}$"/>)
+<img align="center" src="https://latex.codecogs.com/svg.latex?$C(t)$"/>: Number of Consumers in the Scheduling System (<img align="center" src="https://latex.codecogs.com/svg.latex?$\in\mathbb{Z}_{\geqslant}_{0}$"/>)
   
 <img align="center" src="https://latex.codecogs.com/svg.latex?$C(t)=A(t)-D(t)$"/>
   
-    
-<img align="center" src="https://latex.codecogs.com/svg.latex?$G(t)$"/>: Number of Consumers being Served (<img align="center" src="https://latex.codecogs.com/svg.latex?$\in\mathbb{N}_{\geqslant}_{0}$"/>)
   
-<img align="center" src="https://latex.codecogs.com/svg.latex?$Z_{in}(t)$"/>: Size of Resources Allocated (between negative INF and 0)
+<img align="center" src="https://latex.codecogs.com/svg.latex?$G(t)$"/>: Number of Consumers being Served (<img align="center" src="https://latex.codecogs.com/svg.latex?$\in\mathbb{Z}_{\geqslant}_{0}$"/>)
   
-Z_out(t): Size of Resources Released (between 0 and INF)
+<img align="center" src="https://latex.codecogs.com/svg.latex?$Z_{in}(t)$"/>: Size of Resources Allocated (<img align="center" src="https://latex.codecogs.com/svg.latex?$\in\mathbb{Z}_{\leqslant}_{0}$"/>)
   
-\delta Z: Size of Resources being Used (between 0 and INF)
+<img align="center" src="https://latex.codecogs.com/svg.latex?$Z_{out}(t)$"/>: Size of Resources Released (<img align="center" src="https://latex.codecogs.com/svg.latex?$\in\mathbb{Z}_{\geqslant}_{0}$"/>)
+  
+<img align="center" src="https://latex.codecogs.com/svg.latex?$\deltaZ$"/>: Size of Resources being Used (<img align="center" src="https://latex.codecogs.com/svg.latex?$\in\mathbb{Z}_{\geqslant}_{0}$"/>)
   
 \delta Z = Z_out(t) - Z_in(t)
   
-R(t): Size of Resources in Total (between 0 and INF)
+R(t): Size of Resources in Total (<img align="center" src="https://latex.codecogs.com/svg.latex?$\in\mathbb{Z}_{\geqslant}_{0}$"/>)
   
 Open(R(t)) = R(t) - \delta Z: Size of Resources Open
   
