@@ -40,9 +40,9 @@ Until Time t
   
 <img align="center" src="https://latex.codecogs.com/svg.latex?$A(t)$"/>: Number of Consumers Arrived (<img align="center" src="https://latex.codecogs.com/svg.latex?$\in\mathbb{N}_{\geqslant}_{0}$"/>)
   
-<img align="center" src="https://latex.codecogs.com/svg.latex?$D(t)$"/>: Number of Consumers Departed (between 0 and INF)
+<img align="center" src="https://latex.codecogs.com/svg.latex?$D(t)$"/>: Number of Consumers Departed (<img align="center" src="https://latex.codecogs.com/svg.latex?$\in\mathbb{N}_{\geqslant}_{0}$"/>)
   
-<img align="center" src="https://latex.codecogs.com/svg.latex?$C(t)$"/>: Number of Consumers in the Scheduling System (between 0 and INF)
+<img align="center" src="https://latex.codecogs.com/svg.latex?$C(t)$"/>: Number of Consumers in the Scheduling System (<img align="center" src="https://latex.codecogs.com/svg.latex?$\in\mathbb{N}_{\geqslant}_{0}$"/>)
   
 <img align="center" src="https://latex.codecogs.com/svg.latex?$C(t)=A(t)-D(t)$"/>
   
