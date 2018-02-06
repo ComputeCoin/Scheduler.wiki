@@ -33,7 +33,7 @@ A scheduling system consists of two parts: queue and service mechanism. It can h
   
 Until Time t
   
-<img src="https://latex.codecogs.com/svg.latex?$A(t)$" align="middle"/>: Number of Consumers Arrived (<img src="https://latex.codecogs.com/svg.latex?$\in\mathbb{N}_{\geqslant}_{0}$"/>)
+<img src="https://latex.codecogs.com/svg.latex?$A(t)$" align="center"/>: Number of Consumers Arrived (<img src="https://latex.codecogs.com/svg.latex?$\in\mathbb{N}_{\geqslant}_{0}$"/>)
   
 <img src="https://latex.codecogs.com/svg.latex?$D(t)$"/>: Number of Consumers Departed (between 0 and INF)
   
@@ -59,6 +59,3 @@ Open(R(t)) = R(t) - \delta Z: Size of Resources Open
   
 <a href="https://www.codecogs.com/eqnedit.php?latex=$A(t)$" target="_blank"><img src="https://latex.codecogs.com/gif.latex?$A(t)$" title="$A(t)$" /></a>
   
-<div style="float:left">
-![](https://latex.codecogs.com/svg.latex?$A(t)$)afwfwefwa
-</div>
