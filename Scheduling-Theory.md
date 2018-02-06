@@ -13,6 +13,7 @@ In order to describe the process, it will be useful to define some variables tha
 * #### Resource:
 * #### Consumer:
 * #### Scheduling System:
+* #### Server:
 * #### Source: 
     * Definition:
       + A collection of consumers providing inputs to the scheduling system. 
@@ -55,7 +56,4 @@ R(t): Size of Resources in Total (between 0 and INF)
   
 Open(R(t)) = R(t) - \delta Z: Size of Resources Open
   
-<img src="https://latex.codecogs.com/svg.latex?\Large&space;x=\frac{-b\pm\sqrt{b^2-4ac}}{2a}" title="\Large x=\frac{-b\pm\sqrt{b^2-4ac}}{2a}" />
-  
-<a href="https://www.codecogs.com/eqnedit.php?latex=$A(t)$" target="_blank"><img src="https://latex.codecogs.com/gif.latex?$A(t)$" title="$A(t)$" /></a>
   
