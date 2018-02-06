@@ -4,16 +4,20 @@ The main difference between a queueing system and a scheduling system is in the 
 
 In order to describe the process, it will be useful to define some variables that will perform some book keeping. I make the following definitions:
 * #### Requirement: 
+* #### Consumer:
+* #### Resource:
 * #### Specification:
     * Definition:
       + A specification, s, is a pair (X, L) where X is a set, and L is a set of requirements over X. 
       + A specification over a set X, Spec(X), can be denoted as the following.
       + <img align="center" src="https://latex.codecogs.com/svg.latex?$\bigcap{Req_{c}(X)}$"/>
-        
-* #### Resource:
-* #### Consumer:
-* #### Scheduling System:
 * #### Server:
+* #### Queue:
+* #### Service Mechanism:
+* #### Scheduling System:
+    * Saturated Scheduling System
+    * Unsaturated Scheduling System
+  
 * #### Source: 
     * Definition:
       + A collection of consumers providing inputs to the scheduling system. 
@@ -25,8 +29,8 @@ In order to describe the process, it will be useful to define some variables tha
     * Variables:
       + <img align="center" src="https://latex.codecogs.com/svg.latex?$A(t)$"/>
   
-* #### Queue: 
-* #### Service Mechanism: 
+
+ 
 * #### Sink: 
   
   
