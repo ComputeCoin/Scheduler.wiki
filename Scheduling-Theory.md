@@ -55,10 +55,11 @@ Until Time t
   
 <img align="center" src="https://latex.codecogs.com/svg.latex?$\bigtriangleup{Z(t)}$"/>: Size of Resources being Used (<img align="center" src="https://latex.codecogs.com/svg.latex?$\in\mathbb{Z}_{\geqslant}_{0}$"/>)
   
-\delta Z = Z_out(t) - Z_in(t)
+<img align="center" src="https://latex.codecogs.com/svg.latex?$\bigtriangleup{Z(t)}=Z_{out}(t)-Z_{in}(t)$"/>
   
-R(t): Size of Resources in Total (<img align="center" src="https://latex.codecogs.com/svg.latex?$\in\mathbb{Z}_{\geqslant}_{0}$"/>)
+<img align="center" src="https://latex.codecogs.com/svg.latex?$R(t)$"/>: Size of Resources in Total (<img align="center" src="https://latex.codecogs.com/svg.latex?$\in\mathbb{Z}_{\geqslant}_{0}$"/>)
   
-Open(R(t)) = R(t) - \delta Z: Size of Resources Open
+<img align="center" src="https://latex.codecogs.com/svg.latex?$Open(R(t))$"/>: Size of Resources Open
   
+<img align="center" src="https://latex.codecogs.com/svg.latex?$Open(R(t))=R(t)-\delta{Z}$"/>
   
