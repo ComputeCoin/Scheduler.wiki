@@ -46,9 +46,9 @@ Until Time t
   
 <img align="center" src="https://latex.codecogs.com/svg.latex?$C(t)=A(t)-D(t)$"/>
   
-G(t): Number of Consumers being Served (between 0 and INF)
+<img align="center" src="https://latex.codecogs.com/svg.latex?$G(t)$"/>: Number of Consumers being Served (between 0 and INF)
   
-Z_in(t): Size of Resources Allocated (between negative INF and 0)
+<img align="center" src="https://latex.codecogs.com/svg.latex?$Z_{in}(t)$"/>: Size of Resources Allocated (between negative INF and 0)
   
 Z_out(t): Size of Resources Released (between 0 and INF)
   
