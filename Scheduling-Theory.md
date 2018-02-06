@@ -53,7 +53,7 @@ Until Time t
   
 <img align="center" src="https://latex.codecogs.com/svg.latex?$Z_{out}(t)$"/>: Size of Resources Released (<img align="center" src="https://latex.codecogs.com/svg.latex?$\in\mathbb{Z}_{\geqslant}_{0}$"/>)
   
-<img align="center" src="https://latex.codecogs.com/svg.latex?$\deltaZ$"/>: Size of Resources being Used (<img align="center" src="https://latex.codecogs.com/svg.latex?$\in\mathbb{Z}_{\geqslant}_{0}$"/>)
+<img align="center" src="https://latex.codecogs.com/svg.latex?$\bigtriangleup{Z}$"/>: Size of Resources being Used (<img align="center" src="https://latex.codecogs.com/svg.latex?$\in\mathbb{Z}_{\geqslant}_{0}$"/>)
   
 \delta Z = Z_out(t) - Z_in(t)
   
