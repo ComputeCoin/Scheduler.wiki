@@ -61,5 +61,5 @@ Until Time t
   
 <img align="center" src="https://latex.codecogs.com/svg.latex?$Open(R(t))$"/>: Size of Resources Open (<img align="center" src="https://latex.codecogs.com/svg.latex?$\in\mathbb{Z}_{\geqslant}_{0}$"/>)
   
-<img align="center" src="https://latex.codecogs.com/svg.latex?$Open(R(t))=R(t)-\bigtriangleup{Z}$"/>
+<img align="center" src="https://latex.codecogs.com/svg.latex?$Open(R(t))=R(t)-\bigtriangleup{Z(t)}$"/>
   
