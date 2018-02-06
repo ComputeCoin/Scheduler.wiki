@@ -8,7 +8,7 @@ In order to describe the process, it will be useful to define some variables tha
     * Definition:
       + A specification, s, is a pair (X, L) where X is a set, and L is a set of requirements over X. 
       + A specification over a set X, Spec(X), can be denoted as the following.
-      + <img src="https://latex.codecogs.com/svg.latex?$\bigcap{Req_{c}(X)}$"/>
+      + <img align="center" src="https://latex.codecogs.com/svg.latex?$\bigcap{Req_{c}(X)}$"/>
         
 * #### Resource:
 * #### Consumer:
@@ -22,7 +22,7 @@ In order to describe the process, it will be useful to define some variables tha
       + Interarrival Distribution (M=exponential, L=erlang)
       + Maximum Size
     * Variables:
-      + <img src="https://latex.codecogs.com/svg.latex?$A(t)$"/>
+      + <img align="center" src="https://latex.codecogs.com/svg.latex?$A(t)$"/>
   
 * #### Queue: 
 * #### Service Mechanism: 
