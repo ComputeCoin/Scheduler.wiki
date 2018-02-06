@@ -45,8 +45,9 @@ Until Time t
 <img align="center" src="https://latex.codecogs.com/svg.latex?$C(t)$"/>: Number of Consumers in the Scheduling System (<img align="center" src="https://latex.codecogs.com/svg.latex?$\in\mathbb{N}_{\geqslant}_{0}$"/>)
   
 <img align="center" src="https://latex.codecogs.com/svg.latex?$C(t)=A(t)-D(t)$"/>
-  
-<img align="center" src="https://latex.codecogs.com/svg.latex?$G(t)$"/>: Number of Consumers being Served (between 0 and INF)
+
+    
+<img align="center" src="https://latex.codecogs.com/svg.latex?$G(t)$"/>: Number of Consumers being Served (<img align="center" src="https://latex.codecogs.com/svg.latex?$\in\mathbb{N}_{\geqslant}_{0}$"/>)
   
 <img align="center" src="https://latex.codecogs.com/svg.latex?$Z_{in}(t)$"/>: Size of Resources Allocated (between negative INF and 0)
   
