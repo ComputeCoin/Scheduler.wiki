@@ -65,4 +65,4 @@ Until Time t
   
 A consumer c is a 3-tuple (k, Spec, t), where k is the size of its required resources, Spec is the specification for such resources, and t is its expected maximum run time.
   
-  
+<img align="center" src="https://latex.codecogs.com/svg.latex?$Req_c(X):={x\in{X}|p(x)}$"/>
