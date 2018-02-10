@@ -8,7 +8,7 @@ In order to describe the process, it will be useful to define some variables tha
       + A requirement is a Boolean function <img align="center" src="https://latex.codecogs.com/svg.latex?$p\,:\,X\rightarrow\mathbb{B}$"/>, where <img align="center" src="https://latex.codecogs.com/svg.latex?${\mathbb{B}}=\{True,\,False\}$"/>.
       + A requirement operator is <img align="center" src="https://latex.codecogs.com/svg.latex?$Req\,:\,X\rightarrow2^X$"/>, where X is a set, <img align="center" src="https://latex.codecogs.com/svg.latex?$Req_p(X):=\{x\in{X}\:|\:p(x)\}\subsetX$"/>
     * Properties:
-      + (1). Given <img align="center" src="https://latex.codecogs.com/svg.latex?$p(x)=p_1(x)\wedge_p_2(x)$"/>
+      + (1). Given <img align="center" src="https://latex.codecogs.com/svg.latex?$p(x)=p_1(x){\wedge}p_2(x)$"/>
 
 * #### Consumer:
 * #### Resource:
