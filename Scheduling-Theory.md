@@ -8,7 +8,7 @@ In order to describe the process, it will be useful to define some variables tha
       + A requirement on <img align="bottom" src="https://latex.codecogs.com/svg.latex?$\displaystyle{X}$"/> is a Boolean function <img align="center" src="https://latex.codecogs.com/svg.latex?$\displaystyle{p:X\rightarrow{\mathbb{B}}}$"/>, where <img align="bottom" src="https://latex.codecogs.com/svg.latex?$\displaystyle{X}$"/> is a set and <img align="center" src="https://latex.codecogs.com/svg.latex?$\displaystyle\mathbb{B}=\{True,\,False\}$"/>.
       + A requirement operator on <img align="center" src="https://latex.codecogs.com/svg.latex?$\displaystyle{X}$"/> is a set mapping <img align="center" src="https://latex.codecogs.com/svg.latex?$\displaystyle{Req:X\rightarrow{2^X}}$"/>, where <img align="bottom" src="https://latex.codecogs.com/svg.latex?$\displaystyle{X}$"/> is a set, <img align="center" src="https://latex.codecogs.com/svg.latex?$\displaystyle{Req_p(X):=\{x\in{X}\:|\:p(x)\}\subset{X}}$"/>.
     * Properties:
-      + (1) Given <img align="center" src="https://latex.codecogs.com/svg.latex?$\displaystyle{p(x)=p_1(x)\wedge{p_2(x)}:=p_1(x)\cdot{p_2(x)}}$"/>, <img align="center" src="https://latex.codecogs.com/svg.latex?$\displaystyle{Req_p(X)=Req_p_1(X)\cap{Req_p_2(X)}:=Req_p_1(X)\cdot{Req_p_2(X)}}$"/>.
+      + (1) Given <img align="center" src="https://latex.codecogs.com/svg.latex?$\displaystyle{p(x)=p_1(x)\wedge{p_2(x)}:=p_1(x)\cdot{p_2(x)}}$"/>, <img align="center" src="https://latex.codecogs.com/svg.latex?$\displaystyle{Req_p(X)=Req_p_1(X)\cap{Req_p_2(X)}:=Req_{p_1}(X)\cdot{Req_p_2(X)}}$"/>.
       + (2) Given <img align="center" src="https://latex.codecogs.com/svg.latex?$\displaystyle{p(x)=p_1(x)\cdot{p_2(x)}}$"/>,
 
 * #### Consumer:
