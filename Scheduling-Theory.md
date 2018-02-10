@@ -67,6 +67,6 @@ A consumer c is a 3-tuple (k, Spec, t), where k is the size of its required reso
    
 <img align="center" src="https://latex.codecogs.com/svg.latex?$Req_c(X):=\{x\in{X}|p(x)\}$"/><br />
 
-<img align="center" src="https://latex.codecogs.com/svg.latex?$\psi(x):=(\psi_i(x))_{i=1}^n\\$"/>  
+<img align="center" src="https://latex.codecogs.com/svg.latex?$\psi(x):=(\psi_i(x))_{i=1}^n$"/><br />
    
 <img align="center" src="https://latex.codecogs.com/svg.latex?$\quad$"/>
