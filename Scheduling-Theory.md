@@ -79,4 +79,4 @@ A consumer c is a 3-tuple (k, Spec, t), where k is the size of its required reso
 
 
 
-<img align="center" src="https://latex.codecogs.com/svg.latex?$\quad$"/><br />
+<img align="center" src="https://latex.codecogs.com/svg.latex?$\displaystyle\quad$"/><br />
