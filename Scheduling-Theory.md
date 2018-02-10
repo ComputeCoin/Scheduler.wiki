@@ -5,8 +5,8 @@ The main difference between a queueing system and a scheduling system is in the 
 In order to describe the process, it will be useful to define some variables that will perform some book keeping. I make the following definitions:
 * #### Requirement: 
     * Definition:
-      + A requirement is a Boolean function <img align="center" src="https://latex.codecogs.com/svg.latex?$\displaystyle{p\,:\,X\rightarrow\mathbb{B}}$"/>, where <img align="center" src="https://latex.codecogs.com/svg.latex?$\displaystyle\mathbb{B}=\{True,\,False\}$"/>.
-      + A requirement operator is <img align="center" src="https://latex.codecogs.com/svg.latex?$Req\,:\,X\rightarrow2^X$"/>, where X is a set, <img align="center" src="https://latex.codecogs.com/svg.latex?$\Req_p(X):=\{x\in{X}\:|\:p(x)\}\subsetX$"/>
+      + A requirement is a Boolean function <img align="center" src="https://latex.codecogs.com/svg.latex?$\displaystyle{p:X\rightarrow\mathbb{B}}$"/>, where <img align="center" src="https://latex.codecogs.com/svg.latex?$\displaystyle\mathbb{B}=\{True,\,False\}$"/>.
+      + A requirement operator is <img align="center" src="https://latex.codecogs.com/svg.latex?$\displaystyle{Req:X\rightarrow2^X}$"/>, where X is a set, <img align="center" src="https://latex.codecogs.com/svg.latex?$\displaystyle{Req_p(X):=\{x\in{X}\:|\:p(x)\}\subsetX}$"/>
     * Properties:
       + (1). Given <img align="center" src="https://latex.codecogs.com/svg.latex?$\displaystyle{p(x)=p_1(x){\wedge}p_2(x)}$"/>
 
