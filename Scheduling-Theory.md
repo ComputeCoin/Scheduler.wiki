@@ -9,6 +9,7 @@ In order to describe the process, it will be useful to define some variables tha
       + A requirement operator on <img align="center" src="https://latex.codecogs.com/svg.latex?$\displaystyle{X}$"/> is a set mapping <img align="center" src="https://latex.codecogs.com/svg.latex?$\displaystyle{Req:X\rightarrow2^X}$"/>, where <img align="bottom" src="https://latex.codecogs.com/svg.latex?$\displaystyle{X}$"/> is a set, <img align="center" src="https://latex.codecogs.com/svg.latex?$\displaystyle{Req_p(X):=\{x\in{X}\:|\:p(x)\}\subset{X}}$"/>.
     * Properties:
       + (1) Given <img align="center" src="https://latex.codecogs.com/svg.latex?$\displaystyle{p(x)=p_1(x){\wedge}p_2(x)}$"/>, <img align="center" src="https://latex.codecogs.com/svg.latex?$\displaystyle{Req_p(X)=Req_p_1(X)\cap{Req_p_2(X)}:=Req_p_1(X)\cdot{Req_p_2(X)}}$"/>.
+      + (2) Given <img align="center" src="https://latex.codecogs.com/svg.latex?$\displaystyle{p(x)=p_1(x){\wedge}p_2(x)}$"/>,
 
 * #### Consumer:
 * #### Resource:
