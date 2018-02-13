@@ -14,8 +14,7 @@ In order to describe the process, it will be useful to define some variables tha
 * #### Specification:
     * Definition:
       + A specification, s, is a pair (X, L) where X is a set, and L is a set of requirements over X. 
-      + A specification over a set X, Spec(X), can be denoted as the following.
-      + <img align="center" src="https://latex.codecogs.com/svg.latex?$\bigcap{Req_{c}(X)}$"/>
+
 * #### Consumer:
 * #### Resource:
 * #### Server:
