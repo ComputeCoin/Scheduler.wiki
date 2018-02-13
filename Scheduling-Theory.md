@@ -9,7 +9,8 @@ In order to describe the process, it will be useful to define some variables tha
       + A requirement operator on <img align="center" src="https://latex.codecogs.com/svg.latex?$\displaystyle{X}$"/> is a set mapping <img align="center" src="https://latex.codecogs.com/svg.latex?$\displaystyle{Req:X\rightarrow{2^X}}$"/>, where <img align="bottom" src="https://latex.codecogs.com/svg.latex?$\displaystyle{X}$"/> is a set, <img align="center" src="https://latex.codecogs.com/svg.latex?$\displaystyle{Req_p(X):=\{x\in{X}\:|\:p(x)\}\subset{X}}$"/>.
     * Properties:
       + (1) Given a requirement <img align="center" src="https://latex.codecogs.com/svg.latex?$\displaystyle{p(x)=p_1(x)\wedge{p_2(x)}:=p_1(x)\cdot{p_2(x)}}$"/>, <img align="center" src="https://latex.codecogs.com/svg.latex?$\displaystyle{Req_p(X)=Req_p_1(X)\cap{Req_p_2(X)}}$"/>.
-      + (2) Given a requirement <img align="center" src="https://latex.codecogs.com/svg.latex?$\displaystyle{p(X\times{Y})=p_1(X)\cdot{p_2(Y)}}$"/>, <img align="center" src="https://latex.codecogs.com/svg.latex?$\displaystyle{Req_p(X\times{Y})=Req_p_1(X)\times{Req_p_2(Y)}}$"/>.
+      + (2) Given a requirement <img align="center" src="https://latex.codecogs.com/svg.latex?$\displaystyle{p(X\times{Y})=p_1(X)\cdot{p_2(Y)}}$"/>, <img align="center" src="https://latex.codecogs.com/svg.latex?$\displaystyle{Req_p(X\times{Y})=Req_p_1(X)\times{Req_p_2(Y)}}$"/>. In this case, <img align="center" src="https://latex.codecogs.com/svg.latex?$\displaystyle{p(X)}$"/> is a separable requirement.
+      + (3) Given any requirement <img align="center" src="https://latex.codecogs.com/svg.latex?$\displaystyle{p(X\times{Y})}$"/>, it can be written as <img align="center" src="https://latex.codecogs.com/svg.latex?$\displaystyle{p(X\times{Y})=p_1(X)\cdot{p_2(Y)}}$"/>
 
 * #### Specification:
     * Definition:
