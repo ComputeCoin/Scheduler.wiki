@@ -11,13 +11,13 @@ In order to describe the process, it will be useful to define some variables tha
       + (1) Given <img align="center" src="https://latex.codecogs.com/svg.latex?$\displaystyle{p(x)=p_1(x)\wedge{p_2(x)}:=p_1(x)\cdot{p_2(x)}}$"/>, <img align="center" src="https://latex.codecogs.com/svg.latex?$\displaystyle{Req_p(X)=Req_p_1(X)\cap{Req_p_2(X)}:=Req_p_1(X)\cdot{Req_p_2(X)}}$"/>.
       + (2) Given <img align="center" src="https://latex.codecogs.com/svg.latex?$\displaystyle{p(X\times{Y})=p_1(X)\cdot{p_2(Y)}}$"/>, <img align="center" src="https://latex.codecogs.com/svg.latex?$\displaystyle{Req_p(X\times{Y})=Req_p_1(X)\times{Req_p_2(Y)}}$"/>.
 
-* #### Consumer:
-* #### Resource:
 * #### Specification:
     * Definition:
       + A specification, s, is a pair (X, L) where X is a set, and L is a set of requirements over X. 
       + A specification over a set X, Spec(X), can be denoted as the following.
       + <img align="center" src="https://latex.codecogs.com/svg.latex?$\bigcap{Req_{c}(X)}$"/>
+* #### Consumer:
+* #### Resource:
 * #### Server:
 * #### Queue:
 * #### Service Mechanism:
